@@ -1,4 +1,4 @@
-# Bem vindo
+# Bem vindo!
 Bem vindo a documentação do Portfolio web.
 
 ## Ultimas atualizações:
